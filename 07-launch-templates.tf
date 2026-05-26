@@ -1,6 +1,6 @@
 # Launch Template for Private Client Auto Scaling Group
 resource "aws_launch_template" "private_client_asg" {
-  name     = "private-client-asg-lt"
+  name     = "${local.name_prefix}-private-client-asg-lt"
   image_id = data.aws_ami.amazon_linux_2023.id
   # image_id = data.aws_ssm_parameter.al2023.value  # Alternatively, use latest AL2023 AMI via SSM Parameter Store (From Aaron's code. Looks simpler)
   instance_type          = "t3.micro"

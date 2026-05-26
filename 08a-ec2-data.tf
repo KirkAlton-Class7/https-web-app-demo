@@ -6,7 +6,9 @@ data "aws_ami" "microsoft_windows_server_2025" {
 
   filter {
     name   = "name"
-    values = ["Windows_Server-2025-English-Full-Base-2025*"]
+    values = ["Windows_Server-2025-English*"]
+    # values = ["Windows_Server-2025-English-Full-Base-2025*"]
+
   }
 
   filter {

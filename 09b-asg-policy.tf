@@ -1,5 +1,5 @@
 resource "aws_autoscaling_policy" "private_client_asg" {
-  name                      = "private-client-asg-policy"
+  name                      = "${local.name_prefix}-private-client-asg-policy"
   autoscaling_group_name    = aws_autoscaling_group.private_client_asg.id
   policy_type               = "TargetTrackingScaling"
   estimated_instance_warmup = 60

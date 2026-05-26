@@ -2,7 +2,7 @@
 
 # Redis/Memcache SG
 resource "aws_security_group" "private_data_redis" {
-  name        = "private_data_redis_sg"
+  name        = "${local.name_prefix}-private_data_redis_sg"
   description = "Allow local traffic for private data resources"
   vpc_id      = aws_vpc.main.id
 
@@ -31,7 +31,7 @@ resource "aws_vpc_security_group_ingress_rule" "allow_inbound_redis_from_private
 
 # MySQL SG
 resource "aws_security_group" "private_data_mysql" {
-  name        = "private_data_mysql_sg"
+  name        = "${local.name_prefix}-private_data_mysql_sg"
   description = "Allow local traffic for private data resources"
   vpc_id      = aws_vpc.main.id
 
@@ -60,7 +60,7 @@ resource "aws_vpc_security_group_ingress_rule" "allow_inbound_mysql_from_private
 
 # PostgreSQL SG
 resource "aws_security_group" "private_data_postgresql" {
-  name        = "private_data_postgresql_sg"
+  name        = "${local.name_prefix}-private_data_postgresql_sg"
   description = "Allow local traffic for private data resources"
   vpc_id      = aws_vpc.main.id
 
@@ -89,7 +89,7 @@ resource "aws_vpc_security_group_ingress_rule" "allow_inbound_postgresql_from_pr
 
 # Oracle SG
 resource "aws_security_group" "private_data_oracle" {
-  name        = "private_data_oracle_sg"
+  name        = "${local.name_prefix}-private_data_oracle_sg"
   description = "Allow local traffic for private data resources"
   vpc_id      = aws_vpc.main.id
 
@@ -117,7 +117,7 @@ resource "aws_vpc_security_group_ingress_rule" "allow_inbound_oracle_from_privat
 
 # MSSQL SG
 resource "aws_security_group" "private_data_mssql" {
-  name        = "private_data_mssql_sg"
+  name        = "${local.name_prefix}-private_data_mssql_sg"
   description = "Allow local traffic for private data resources"
   vpc_id      = aws_vpc.main.id
 
@@ -146,7 +146,7 @@ resource "aws_vpc_security_group_ingress_rule" "allow_inbound_mssql_from_private
 
 # MongoDB SG
 resource "aws_security_group" "private_data_mongodb" {
-  name        = "private_data_mongodb_sg"
+  name        = "${local.name_prefix}-private_data_mongodb_sg"
   description = "Allow local traffic for private data resources"
   vpc_id      = aws_vpc.main.id
 

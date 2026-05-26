@@ -2,11 +2,11 @@
 
 #Private Client ASG Target Group
 resource "aws_lb_target_group" "private_asg_tg" {
-  name        = "private-client-asg-tg"
+  name        = "${local.name_prefix}-private-client-tg"
   target_type = "instance"
   protocol    = "HTTP"
   port        = 80
-  vpc_id = aws_vpc.main.id
+  vpc_id      = aws_vpc.main.id
 
   load_balancing_algorithm_type     = "round_robin"
   load_balancing_cross_zone_enabled = true
@@ -16,7 +16,7 @@ resource "aws_lb_target_group" "private_asg_tg" {
     enabled             = true
     healthy_threshold   = 3
     interval            = 30
-    path                = "/" # For HTTP and HTTPS health checks, the default is "/". For gRPC health checks, the default is "/AWS.ALB/healthcheck".
+    path                = "/"    # For HTTP and HTTPS health checks, the default is "/". For gRPC health checks, the default is "/AWS.ALB/healthcheck".
     protocol            = "HTTP" # TCP (Layer 4) is not supported for health checks if the protocol of the target group is HTTP or HTTPS (Layer 7). This is a mismatch and won't work.
     port                = "80"
     timeout             = 6

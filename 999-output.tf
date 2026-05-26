@@ -92,9 +92,9 @@ output "vpc_id" {
 output "public_app_lb_01_ifno" {
   value = [
     {
-      name       = aws_lb.public_app_lb_01.tags["Name"]
-      subnets  = aws_lb.public_app_lb_01.subnets
-      url        = "http://${aws_lb.public_app_lb_01.dns_name}/"
+      name    = aws_lb.public_app_lb_01.tags["Name"]
+      subnets = aws_lb.public_app_lb_01.subnets
+      url     = "http://${aws_lb.public_app_lb_01.dns_name}/"
     }
   ]
 

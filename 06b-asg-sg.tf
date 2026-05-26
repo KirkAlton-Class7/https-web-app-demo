@@ -1,6 +1,6 @@
 # Private ASG Security Group
 resource "aws_security_group" "private_asg" {
-  name        = "private_asg_sg"
+  name        = "${local.name_prefix}-private_asg_sg"
   description = "Only allow inbound traffic from public-application-lb-sg"
   vpc_id      = aws_vpc.main.id
 
@@ -42,8 +42,8 @@ resource "aws_vpc_security_group_egress_rule" "allow_http_outbound_ipv4_private_
   security_group_id = aws_security_group.private_asg.id
   cidr_ipv4         = "0.0.0.0/0"
   ip_protocol       = "tcp"
-  to_port           =  80
-  from_port         =  80
+  to_port           = 80
+  from_port         = 80
 }
 
 # SG Rule: Allow HTTPS Outbound IPv4 for Private ASG SG (for package updates)
@@ -51,6 +51,6 @@ resource "aws_vpc_security_group_egress_rule" "allow_https_outbound_ipv4_private
   security_group_id = aws_security_group.private_asg.id
   cidr_ipv4         = "0.0.0.0/0"
   ip_protocol       = "tcp"
-  to_port           =  443
-  from_port         =  443
+  to_port           = 443
+  from_port         = 443
 }

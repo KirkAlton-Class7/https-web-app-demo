@@ -1,6 +1,6 @@
 # Public App Security Group
 resource "aws_security_group" "public_app" {
-  name        = "public_app_sg"
+  name        = "${local.name_prefix}-public_app_sg"
   description = "Allow all inbound/outbound traffic for HTTP, HTTPS and SSH"
   vpc_id      = aws_vpc.main.id
 
@@ -48,7 +48,7 @@ resource "aws_vpc_security_group_egress_rule" "allow_all_outbound_ipv4_public_ap
 
 # Bastion Host Security Group
 resource "aws_security_group" "bastion_host" {
-  name        = "bastion_host_sg"
+  name        = "${local.name_prefix}-bastion_host_sg"
   description = "Allow RDP access from authorized IPs"
   vpc_id      = aws_vpc.main.id
 
@@ -76,7 +76,7 @@ resource "aws_vpc_security_group_egress_rule" "allow_all_outbound_ipv4_bastion" 
 
 # Private App Security Group
 resource "aws_security_group" "private_app" {
-  name        = "private_app_sg"
+  name        = "${local.name_prefix}-private_app_sg"
   description = "Only allow inbound traffic from public-application-sg"
   vpc_id      = aws_vpc.main.id
 
@@ -117,8 +117,8 @@ resource "aws_vpc_security_group_egress_rule" "allow_http_outbound_ipv4_private_
   security_group_id = aws_security_group.private_app.id
   cidr_ipv4         = "0.0.0.0/0"
   ip_protocol       = "tcp"
-  to_port           =  80
-  from_port         =  80
+  to_port           = 80
+  from_port         = 80
 }
 
 # SG Rule: Allow HTTPS Outbound IPv4 for Private App SG (for package updates)
@@ -126,6 +126,6 @@ resource "aws_vpc_security_group_egress_rule" "allow_https_outbound_ipv4_private
   security_group_id = aws_security_group.private_app.id
   cidr_ipv4         = "0.0.0.0/0"
   ip_protocol       = "tcp"
-  to_port           =  443
-  from_port         =  443
+  to_port           = 443
+  from_port         = 443
 }
