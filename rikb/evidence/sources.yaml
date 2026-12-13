@@ -1,0 +1,35 @@
+---
+sources:
+  - id: SRC-001
+    type: git_metadata
+    version_or_commit: 481fd069f3c3e6c1b75add718f9888ab06298108
+    related_evidence:
+      - EVID-001
+  - id: SRC-002
+    type: documentation
+    version_or_commit: 481fd069f3c3e6c1b75add718f9888ab06298108
+    related_evidence:
+      - EVID-002
+    repo_relative_path: README.md
+    git_blob: f8a658453ba87dc2f3ecd1dcdc99d91e487169eb
+  - id: SRC-003
+    type: infrastructure
+    version_or_commit: 481fd069f3c3e6c1b75add718f9888ab06298108
+    related_evidence:
+      - EVID-003
+    repo_relative_path: variables.tf
+    git_blob: 76082c7634d3fa4489253cccd0ac61163d7f9cd4
+  - id: SRC-004
+    type: infrastructure
+    version_or_commit: 481fd069f3c3e6c1b75add718f9888ab06298108
+    related_evidence:
+      - EVID-004
+    repo_relative_path: 10-tg.tf
+    git_blob: 4f75836d307b586a231a094fafc86aa470a95753
+  - id: SRC-005
+    type: automation
+    version_or_commit: 481fd069f3c3e6c1b75add718f9888ab06298108
+    related_evidence:
+      - EVID-005
+    repo_relative_path: public_client_a_script.sh
+    git_blob: 0de30c9ec9afb4e3e511a7fb1e764d576bb276ca

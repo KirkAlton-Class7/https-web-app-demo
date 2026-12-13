@@ -1,0 +1,23 @@
+---
+id: REPO-001
+type: repository
+name: https-web-app-demo
+purpose: The README introduction mentions notes, Terraform, shell tooling.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 24
+  Markdown: 1
+  Shell: 1
+source_commit: 481fd069f3c3e6c1b75add718f9888ab06298108
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity
