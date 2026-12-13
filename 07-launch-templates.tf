@@ -6,7 +6,7 @@ resource "aws_launch_template" "private_client_asg" {
   instance_type          = "t3.micro"
   vpc_security_group_ids = [aws_security_group.private_asg.id]
   #key_name = "osaka-key"  # Replace with your key pair name
-  user_data = filebase64("${path.module}/private_client_a_script.sh") # Custom script path for Client A (base64 encoding required for launch templates)
+  user_data = filebase64("${path.module}/private-client-a-script.sh") # Custom script path for Client A (base64 encoding required for launch templates)
 
   ebs_optimized                        = true
   instance_initiated_shutdown_behavior = "terminate"
