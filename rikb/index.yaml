@@ -483,6 +483,10 @@ artifacts:
     artifact_type: snapshot
     retrieval:
       default_retrieval: false
+  - path: snapshots/2026_12_13/refresh-filenames-20261213T205929Z/checkpoint.yaml
+    artifact_type: snapshot
+    retrieval:
+      default_retrieval: false
   - path: tools/rikb_health_check.py
     artifact_type: framework
     retrieval:

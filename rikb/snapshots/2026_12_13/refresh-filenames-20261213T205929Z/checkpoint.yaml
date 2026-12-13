@@ -1,0 +1,21 @@
+---
+execution_id: refresh-filenames-20261213T205929Z
+predecessor: bootstrap-20261213T184940558391Z
+source_commit: 8f8a423a11245927e63cff3e489de544c17f1c01
+renamed_files:
+  plan_big.png: plan-big.png
+  plan_big.svg: plan-big.svg
+  plan_curved.png: plan-curved.png
+  plan_curved.svg: plan-curved.svg
+  private_client_a_script.sh: private-client-a-script.sh
+  private_client_b_script.sh: private-client-b-script.sh
+  private_client_c_script.sh: private-client-c-script.sh
+  public_client_a_script.sh: public-client-a-script.sh
+  test_sfdp.png: test-sfdp.png
+  test_sfdp.svg: test-sfdp.svg
+verification:
+  identical_renames: 10
+  script_references: 5
+  shell_syntax_passed: 4
+  terraform_validate: passed (0 errors, 0 warnings)
+  cloud_execution: none

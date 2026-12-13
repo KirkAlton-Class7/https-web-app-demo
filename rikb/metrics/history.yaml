@@ -5,3 +5,8 @@ events:
     source_commit: 481fd069f3c3e6c1b75add718f9888ab06298108
     snapshot: snapshots/2026_12_13/bootstrap-20261213T184940558391Z/checkpoint.yaml
     event: Initial local repository knowledge baseline
+  - execution_id: refresh-filenames-20261213T205929Z
+    date: '2026-12-13T20:59:29Z'
+    source_commit: 8f8a423a11245927e63cff3e489de544c17f1c01
+    snapshot: snapshots/2026_12_13/refresh-filenames-20261213T205929Z/checkpoint.yaml
+    event: Reconcile script and diagram filenames

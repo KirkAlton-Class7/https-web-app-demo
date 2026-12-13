@@ -28,5 +28,5 @@ observations:
     type: automation
     source_id: SRC-005
     quote_or_summary: Shell script is present at the cited revision.
-    observed_at: '2026-12-13T18:49:40Z'
+    observed_at: '2026-12-13T20:59:29Z'
     confidence: High

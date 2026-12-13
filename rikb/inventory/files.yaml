@@ -22,7 +22,7 @@ source_files:
     evidence:
       - EVID-004
   - id: FILE-004
-    repo_relative_path: public_client_a_script.sh
+    repo_relative_path: public-client-a-script.sh
     role: Shell script
     size_bytes: 532
     git_blob: 0de30c9ec9afb4e3e511a7fb1e764d576bb276ca

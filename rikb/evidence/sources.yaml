@@ -28,8 +28,8 @@ sources:
     git_blob: 4f75836d307b586a231a094fafc86aa470a95753
   - id: SRC-005
     type: automation
-    version_or_commit: 481fd069f3c3e6c1b75add718f9888ab06298108
+    version_or_commit: 8f8a423a11245927e63cff3e489de544c17f1c01
     related_evidence:
       - EVID-005
-    repo_relative_path: public_client_a_script.sh
+    repo_relative_path: public-client-a-script.sh
     git_blob: 0de30c9ec9afb4e3e511a7fb1e764d576bb276ca

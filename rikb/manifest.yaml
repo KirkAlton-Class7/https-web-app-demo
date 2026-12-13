@@ -5,13 +5,13 @@ repository:
   name: https-web-app-demo
   repo_root_anchor: ${runtime:repo_root}
   branch: main
-  commit: 481fd069f3c3e6c1b75add718f9888ab06298108
+  commit: 8f8a423a11245927e63cff3e489de544c17f1c01
   retrieval_policy: retrieval-policy.yaml
   path_policy: path-policy.yaml
 analysis:
-  execution_id: bootstrap-20261213T184940558391Z
-  execution_mode: bootstrap
-  analysis_date: '2026-12-13T18:49:40Z'
+  execution_id: refresh-filenames-20261213T205929Z
+  execution_mode: refresh
+  analysis_date: '2026-12-13T20:59:29Z'
   ontology_version: '1.0'
   agent: Codex
   scope: Representative static analysis of committed sources and installed framework inventory
@@ -246,6 +246,8 @@ generated_artifacts:
     type: framework
   - path: snapshots/2026_12_13/bootstrap-20261213T184940558391Z/checkpoint.yaml
     type: snapshot
+  - path: snapshots/2026_12_13/refresh-filenames-20261213T205929Z/checkpoint.yaml
+    type: snapshot
   - path: tools/rikb_health_check.py
     type: framework
   - path: tools/rikb_validate_paths.py
@@ -259,4 +261,8 @@ analysis_history:
     date: '2026-12-13T18:49:40Z'
     commit: 481fd069f3c3e6c1b75add718f9888ab06298108
     summary: Initial source and framework baseline
-last_updated: '2026-12-13T18:49:40Z'
+  - execution_id: refresh-filenames-20261213T205929Z
+    date: '2026-12-13T20:59:29Z'
+    commit: 8f8a423a11245927e63cff3e489de544c17f1c01
+    summary: Verify kebab-case paths for startup scripts and diagrams
+last_updated: '2026-12-13T20:59:29Z'

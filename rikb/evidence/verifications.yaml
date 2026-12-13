@@ -34,7 +34,7 @@ verifications:
     inputs:
       - EVID-005
     result: passed
-    verified_at: '2026-12-13T18:49:40Z'
+    verified_at: '2026-12-13T20:59:29Z'
     limitations: Describes the source revision only.
   - id: VERIF-005
     claim_id: CLAIM-005
